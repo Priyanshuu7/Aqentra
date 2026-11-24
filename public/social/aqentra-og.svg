@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">Aqentra: Agentic Workspace</title>
+  <rect width="1200" height="630" fill="#0a0a0a"/>
+  <g fill="none" stroke="#d7a45e" stroke-opacity=".16" stroke-width="2">
+    <path d="M-80 440C124 360 142 590 348 510s224-247 439-156 248 185 493 64"/>
+    <path d="M-80 470C124 390 142 620 348 540s224-247 439-156 248 185 493 64"/>
+    <path d="M-80 500C124 420 142 650 348 570s224-247 439-156 248 185 493 64"/>
+    <path d="M-80 530C124 450 142 680 348 600s224-247 439-156 248 185 493 64"/>
+  </g>
+  <g fill="#f5f2eb" text-anchor="middle" font-family="Arial, sans-serif">
+    <text x="600" y="292" font-size="104" font-weight="700" letter-spacing="1">Aqentra</text>
+    <text x="600" y="354" fill="#aaa69e" font-size="25" font-weight="400">Agentic workspace</text>
+  </g>
+  <path d="M555 400h90" stroke="#d7a45e" stroke-width="4" stroke-linecap="round"/>
+</svg>
