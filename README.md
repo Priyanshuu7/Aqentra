@@ -1,13 +1,10 @@
 <div align="center">
 
-<img width="1280" height="720" alt="Aqentra" src="https://github.com/user-attachments/assets/f7036758-0862-4941-828c-aedace29bbbc" />
-
 # Aqentra
 
 **An agentic workspace: chat with an AI agent that draws on a canvas and writes docs, while your team works alongside it in real time.**
 
-Built step by step in a YouTube tutorial on the **roadsidecoder** channel.<br />
-## ▶ **Watch the tutorial:** https://youtu.be/vNXrFMSAsOA
+
 
 </div>
 
